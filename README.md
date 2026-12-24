@@ -13,3 +13,6 @@ On four grids (20 to 201 points), the average error against the exact solution f
 ## Credit
 Based on the course by Prof. Lorena Barba (Boston University).
 
+# Aknowledgements
+Based on Prof. Lorena Barba's 12 Steps to Navier-Stokes course. I used AI to help in conceptsand debugging. I ran all the simulations and error measurements myself.
+
