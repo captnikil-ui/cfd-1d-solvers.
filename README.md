@@ -1,4 +1,4 @@
-# cfd-1d-solvers.-
+# cfd-1d-solvers.
 # 1D CFD Solvers in MATLAB
 Finite-difference solvers for 1D linear convection, nonlinear convection, diffusion, and Burgers' equation, written while following Lorena Barba's "12 Steps to Navier-Stokes" course.
 
